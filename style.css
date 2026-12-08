@@ -49,3 +49,13 @@ footer { color: var(--muted); font-size: 14px; margin-top: 48px; border-top: 1px
 .ml h2 { margin: 0; }
 .ml p { margin: 6px 0; }
 @media (max-width: 480px) { .ml { flex-direction: column; align-items: flex-start; } }
+video.anim { display: block; width: 100%; max-width: 480px; height: auto; border-radius: 18px; margin: 16px 0; }
+.mistake video { display: block; width: 100%; max-width: 520px; height: auto; border-radius: 12px; margin: 8px 0; }
+.mistake h3 { margin-top: 4px; }
+.fix { background: rgba(46, 160, 67, 0.12); border-radius: 12px; padding: 10px 14px; }
+.cta img { display: block; height: 54px; width: auto; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; margin: 20px 0; }
+.tile { display: flex; flex-direction: column; gap: 4px; color: var(--ink); text-decoration: none; border: 1px solid var(--line); border-radius: 16px; padding: 10px; }
+.tile img { width: 100%; height: auto; border-radius: 10px; }
+.tile span { font-weight: 700; }
+.tile small { color: var(--muted); }
