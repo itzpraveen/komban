@@ -43,9 +43,9 @@ footer { color: var(--muted); font-size: 14px; margin-top: 48px; border-top: 1px
 .store img { display: block; height: 54px; width: auto; }
 .store span { color: var(--muted); font-size: 15px; }
 .shots { display: flex; gap: 14px; overflow-x: auto; padding: 4px 0 12px; scroll-snap-type: x mandatory; }
-.shots img { flex: 0 0 auto; width: 200px; height: auto; border-radius: 18px; scroll-snap-align: start; }
+.shots img, .shots video { flex: 0 0 auto; width: 200px; height: auto; border-radius: 18px; scroll-snap-align: start; }
 .ml { display: flex; gap: 18px; align-items: center; }
-.ml img { flex: 0 0 auto; width: 120px; height: auto; border-radius: 12px; }
+.ml img, .ml video { flex: 0 0 auto; width: 120px; height: auto; border-radius: 12px; }
 .ml h2 { margin: 0; }
 .ml p { margin: 6px 0; }
 @media (max-width: 480px) { .ml { flex-direction: column; align-items: flex-start; } }
